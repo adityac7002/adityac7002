@@ -22,7 +22,7 @@ More recently I've been working in the GenAI and agentic space — LangChain and
 
 ### [TRINETRA — Assume-Breach Banking Fraud Defense](https://github.com/adityac7002/SBIFINNOVATION)
 ![Finalist](https://img.shields.io/badge/PSB_Finnovation_%28SBI%29-National_Finalist-1a1a1a?style=flat-square)
-built with a 2-person team
+built with a 4-person team
 
 A security companion for SBI YONO users, built on one premise: assume the device is already compromised, and verify continuously instead of trusting once. A dual-trigger pipeline (filesystem watcher + OS install broadcast) catches sideloaded fake-banking APKs the moment they land — local certificate and permission checks fire in milliseconds, then a 5-engine cloud pipeline (YARA, Androguard, APKiD, a trained classifier, MITRE-mapped capability detection) confirms the verdict. A separate on-device layer reasons from accelerometer and gyroscope noise to tell a human hand from a remote-control session, entirely offline. Around that core sit multilingual (English/Hindi/Hinglish) SMS-fraud detection, live Certificate Transparency log lookups for phishing links, a RAG-based support assistant grounded in the project's own docs, and Twilio-powered voice/WhatsApp channels for reaching someone with no app installed — all fronted by a FastAPI service mesh and backed by 23 backend and 6 mobile test files.
 
