@@ -24,7 +24,7 @@ I like problems where the data is noisy, the labels shift, and the model still h
 | Result | Competition | Project |
 |:--|:--|:--|
 | **Winner**, 68,000+ teams nationwide | Smart India Hackathon 2025 | [AGROW](https://github.com/adityac7002/AGROW_SIH) |
-| **Finalist**, top 45 of 100,000+ teams | Adobe University Hackathon 2026 | [Brand AI-Readiness Audit](https://github.com/adityac7002/brand-ai-readiness-audit) |
+| **Semi Finalist**, top 45 of 100,000+ teams | Adobe University Hackathon 2026 | [Brand AI-Readiness Audit](https://github.com/adityac7002/brand-ai-readiness-audit) |
 | **National finalist**, top 12 of 500+ teams | PSB Finnovation, State Bank of India | TRINETRA |
 | **National finalist**, from 1,500+ teams | iDEA 2.0, Union Bank of India | [FundLens](https://github.com/adityac7002/Union_Bank) |
 
