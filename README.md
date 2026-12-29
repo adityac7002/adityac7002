@@ -25,7 +25,7 @@ I like problems where the data is noisy, the labels shift, and the model still h
 |:--|:--|:--|
 | **Winner**, 68,000+ teams nationwide | Smart India Hackathon 2025 | [AGROW](https://github.com/adityac7002/AGROW_SIH) |
 | **Semi Finalist**, top 45 of 100,000+ teams | Adobe University Hackathon 2026 | [Brand AI-Readiness Audit](https://github.com/adityac7002/brand-ai-readiness-audit) |
-| **National finalist**, top 12 of 500+ teams | PSB Finnovation, State Bank of India | TRINETRA |
+| **National finalist**, top 12 of 500+ teams | PSB Finnovation, State Bank of India | [TRINETRA](https://github.com/adityac7002/TRINETRA) |
 | **National finalist**, from 1,500+ teams | iDEA 2.0, Union Bank of India | [FundLens](https://github.com/adityac7002/Union_Bank) |
 
 ## Selected work
@@ -42,11 +42,11 @@ Early warning for crop stress. It fuses Sentinel-1 radar with Sentinel-2 optical
 
 `PyTorch` `N-HITS` `Sentinel-1/2` `FastAPI` `Flutter` `Groq` `Gemini` · team of 6
 
-### TRINETRA
+### [TRINETRA](https://github.com/adityac7002/TRINETRA)
 
-A security companion for mobile banking that assumes the phone is already compromised. It checks sideloaded APKs on the device within milliseconds, confirms them through a five-engine cloud pipeline, and uses motion-sensor noise to tell a human hand from a remote-control session, fully offline.
+A security companion for mobile banking that assumes the phone is already compromised. It checks sideloaded APKs on the device within milliseconds, confirms them through a cloud analysis pipeline, and uses motion-sensor noise to tell a human hand from a remote-control session, fully offline.
 
-`Flutter` `Kotlin` `FastAPI` `PostgreSQL` `YARA` `RAG` · team of 4 · private repository
+`Flutter` `Kotlin` `FastAPI` `PostgreSQL` `YARA` `RAG` · team of 4 · write-up only, code is private
 
 ### [FundLens](https://github.com/adityac7002/Union_Bank) &nbsp;·&nbsp; [live demo](https://union-bank-chi.vercel.app/)
 
